@@ -116,8 +116,9 @@ extra lags taken
 ## ARCH Test
 Another aspect to consider is the presence of heteroscedasticity
 this tests whether during rapid fluctuations esiduals variance remain grounded/constant as per assumption or not.
-Arch1 <- arch.test(model1, lags.multi = 5, multivariate.only = TRUE)
-Arch1
+
+`Arch1 <- arch.test(model1, lags.multi = 5, multivariate.only = TRUE)`
+`Arch1`
 
 the results of the ARCH test signify no degree of heteroscedasticity as we fail to reject the null hypothesis.
 as p value is more than 0.05
